@@ -1,18 +1,5 @@
 [
   {
-    "closed_at": "2026-11-21T08:47:29.000Z",
-    "window_hours": 1,
-    "launches": 171,
-    "deployers": 140,
-    "roots": 270,
-    "narratives": 1,
-    "top": null,
-    "top_launches": null,
-    "top_wallets": null,
-    "multiple": null,
-    "baseline_ready": true
-  },
-  {
     "closed_at": "2026-11-21T16:24:44.000Z",
     "window_hours": 1,
     "launches": 287,
@@ -309,6 +296,19 @@
     "top_launches": 12,
     "top_wallets": 12,
     "multiple": 116.3,
+    "baseline_ready": true
+  },
+  {
+    "closed_at": "2026-11-28T23:57:22.000Z",
+    "window_hours": 1,
+    "launches": 187,
+    "deployers": 153,
+    "roots": 254,
+    "narratives": 2,
+    "top": "fortnite",
+    "top_launches": 15,
+    "top_wallets": 15,
+    "multiple": 200.5,
     "baseline_ready": true
   }
 ]
