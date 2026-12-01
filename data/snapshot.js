@@ -4,24 +4,24 @@
     "schema": 1,
     "chain": "robinhood",
     "chain_id": 4663,
-    "closed_at": "2026-12-01T03:20:17.000Z",
-    "opened_at": "2026-12-01T02:20:17.000Z",
+    "closed_at": "2026-12-01T21:40:50.000Z",
+    "opened_at": "2026-12-01T20:40:50.000Z",
     "window_hours": 1,
-    "head_block": 127033239,
-    "start_block": 126998695,
-    "blocks_scanned": 34544,
+    "head_block": 127659642,
+    "start_block": 127625551,
+    "blocks_scanned": 34091,
     "source": "https://rpc.mainnet.chain.robinhood.com",
     "complete": true,
-    "launches": 229,
-    "unnamed_contracts": 7,
-    "via_factory": 207,
+    "launches": 327,
+    "unnamed_contracts": 0,
+    "via_factory": 320,
     "no_receipt": 0,
-    "candidates": 236,
-    "mint_events": 12503,
-    "deployers": 141,
-    "roots": 293,
-    "cleared_multiple": 179,
-    "failed_gates": 178,
+    "candidates": 327,
+    "mint_events": 166693,
+    "deployers": 164,
+    "roots": 499,
+    "cleared_multiple": 351,
+    "failed_gates": 349,
     "baseline_ready": true,
     "baseline_days": 14,
     "config": {
@@ -37,777 +37,769 @@
       "root_max_length": 14
     },
     "themes": [
-      "lmsm"
+      "sheep-sheepcoin"
     ],
-    "top": {
-      "root": "lmsm",
-      "launches": 6,
-      "deployers": 6,
-      "baseline_share": 0.0004,
-      "multiple": 65.5,
-      "state": "WAVE",
-      "reason": ""
-    },
+    "top": null,
     "rows": [
       {
-        "root": "lmsm",
+        "root": "sheep",
         "launches": 6,
         "deployers": 6,
         "baseline_share": 0.0004,
-        "multiple": 65.5,
-        "state": "WAVE",
-        "reason": ""
+        "multiple": 45.9,
+        "state": "MERGED",
+        "reason": "sheep + sheepcoin co-occur 100%, merged to sheep-sheepcoin"
       },
       {
-        "root": "uniswap",
-        "launches": 24,
-        "deployers": 9,
-        "baseline_share": 0.0509,
-        "multiple": 2.1,
-        "state": "BELOW",
-        "reason": "uniswap: 2.1x over baseline < 6.0x required"
-      },
-      {
-        "root": "uni",
-        "launches": 22,
-        "deployers": 7,
-        "baseline_share": 0.0424,
-        "multiple": 2.3,
-        "state": "BELOW",
-        "reason": "uni: 2.3x over baseline < 6.0x required"
-      },
-      {
-        "root": "latens",
-        "launches": 14,
-        "deployers": 2,
+        "root": "sheepcoin",
+        "launches": 6,
+        "deployers": 6,
         "baseline_share": 0.0004,
-        "multiple": 152.8,
-        "state": "THIN",
-        "reason": "latens: 2 deployers < 6 required"
-      },
-      {
-        "root": "ltns",
-        "launches": 14,
-        "deployers": 2,
-        "baseline_share": 0.0004,
-        "multiple": 152.8,
-        "state": "THIN",
-        "reason": "ltns: 2 deployers < 6 required"
-      },
-      {
-        "root": "usdg",
-        "launches": 14,
-        "deployers": 7,
-        "baseline_share": 0.0203,
-        "multiple": 3,
-        "state": "BELOW",
-        "reason": "usdg: 3.0x over baseline < 6.0x required"
+        "multiple": 45.9,
+        "state": "MERGED",
+        "reason": "sheep + sheepcoin co-occur 100%, merged to sheep-sheepcoin"
       },
       {
         "root": "robinhood",
-        "launches": 12,
-        "deployers": 5,
+        "launches": 24,
+        "deployers": 10,
         "baseline_share": 0.0513,
-        "multiple": 1,
+        "multiple": 1.4,
         "state": "BELOW",
-        "reason": "robinhood: 1.0x over baseline < 6.0x required"
+        "reason": "robinhood: 1.4x over baseline < 6.0x required"
       },
       {
-        "root": "prd",
-        "launches": 6,
-        "deployers": 1,
-        "baseline_share": 0.0048,
-        "multiple": 5.5,
+        "root": "nft",
+        "launches": 13,
+        "deployers": 9,
+        "baseline_share": 0.0201,
+        "multiple": 2,
         "state": "BELOW",
-        "reason": "prd: 5.5x over baseline < 6.0x required"
+        "reason": "nft: 2.0x over baseline < 6.0x required"
       },
       {
-        "root": "ctr",
-        "launches": 6,
-        "deployers": 1,
-        "baseline_share": 0.0049,
-        "multiple": 5.3,
-        "state": "BELOW",
-        "reason": "ctr: 5.3x over baseline < 6.0x required"
-      },
-      {
-        "root": "counterparty",
-        "launches": 6,
-        "deployers": 1,
-        "baseline_share": 0.0055,
-        "multiple": 4.8,
-        "state": "BELOW",
-        "reason": "counterparty: 4.8x over baseline < 6.0x required"
-      },
-      {
-        "root": "predictor",
-        "launches": 6,
-        "deployers": 1,
-        "baseline_share": 0.0055,
-        "multiple": 4.8,
-        "state": "BELOW",
-        "reason": "predictor: 4.8x over baseline < 6.0x required"
-      },
-      {
-        "root": "aero",
-        "launches": 6,
+        "root": "nvda",
+        "launches": 9,
         "deployers": 3,
-        "baseline_share": 0.0056,
-        "multiple": 4.7,
-        "state": "BELOW",
-        "reason": "aero: 4.7x over baseline < 6.0x required"
+        "baseline_share": 0.0024,
+        "multiple": 11.5,
+        "state": "THIN",
+        "reason": "nvda: 3 deployers < 6 required"
       },
       {
-        "root": "cow",
+        "root": "usdg",
+        "launches": 8,
+        "deployers": 8,
+        "baseline_share": 0.0203,
+        "multiple": 1.2,
+        "state": "BELOW",
+        "reason": "usdg: 1.2x over baseline < 6.0x required"
+      },
+      {
+        "root": "uniswap",
+        "launches": 8,
+        "deployers": 7,
+        "baseline_share": 0.0509,
+        "multiple": 0.5,
+        "state": "BELOW",
+        "reason": "uniswap: 0.5x over baseline < 6.0x required"
+      },
+      {
+        "root": "some",
         "launches": 6,
-        "deployers": 1,
-        "baseline_share": 0.0072,
-        "multiple": 3.6,
+        "deployers": 4,
+        "baseline_share": 0.0004,
+        "multiple": 45.9,
+        "state": "THIN",
+        "reason": "some: 4 deployers < 6 required"
+      },
+      {
+        "root": "rh",
+        "launches": 6,
+        "deployers": 5,
+        "baseline_share": 0.0036,
+        "multiple": 5.1,
         "state": "BELOW",
-        "reason": "cow: 3.6x over baseline < 6.0x required"
+        "reason": "rh: 5.1x over baseline < 6.0x required"
       },
       {
-        "root": "brownfi",
-        "launches": 4,
-        "deployers": 4,
-        "baseline_share": 0.0025,
-        "multiple": 7,
-        "state": "THIN",
-        "reason": "brownfi: 4 launches < 5 required"
-      },
-      {
-        "root": "bf",
-        "launches": 4,
-        "deployers": 4,
-        "baseline_share": 0.0027,
-        "multiple": 6.5,
-        "state": "THIN",
-        "reason": "bf: 4 launches < 5 required"
+        "root": "positions",
+        "launches": 5,
+        "deployers": 5,
+        "baseline_share": 0.0167,
+        "multiple": 0.9,
+        "state": "BELOW",
+        "reason": "positions: 0.9x over baseline < 6.0x required"
       },
       {
         "root": "layerbank",
         "launches": 4,
         "deployers": 1,
         "baseline_share": 0.0053,
-        "multiple": 3.3,
+        "multiple": 2.3,
         "state": "BELOW",
-        "reason": "layerbank: 3.3x over baseline < 6.0x required"
-      },
-      {
-        "root": "positions",
-        "launches": 4,
-        "deployers": 4,
-        "baseline_share": 0.0167,
-        "multiple": 1,
-        "state": "BELOW",
-        "reason": "positions: 1.0x over baseline < 6.0x required"
-      },
-      {
-        "root": "nft",
-        "launches": 4,
-        "deployers": 4,
-        "baseline_share": 0.0201,
-        "multiple": 0.9,
-        "state": "BELOW",
-        "reason": "nft: 0.9x over baseline < 6.0x required"
-      },
-      {
-        "root": "hamunigiri",
-        "launches": 3,
-        "deployers": 3,
-        "baseline_share": 0.0004,
-        "multiple": 32.8,
-        "state": "THIN",
-        "reason": "hamunigiri: 3 launches < 5 required"
-      },
-      {
-        "root": "jack",
-        "launches": 3,
-        "deployers": 3,
-        "baseline_share": 0.0004,
-        "multiple": 32.8,
-        "state": "THIN",
-        "reason": "jack: 3 launches < 5 required"
-      },
-      {
-        "root": "noesis",
-        "launches": 3,
-        "deployers": 3,
-        "baseline_share": 0.0004,
-        "multiple": 32.8,
-        "state": "THIN",
-        "reason": "noesis: 3 launches < 5 required"
-      },
-      {
-        "root": "nvidia",
-        "launches": 3,
-        "deployers": 3,
-        "baseline_share": 0.0019,
-        "multiple": 6.9,
-        "state": "THIN",
-        "reason": "nvidia: 3 launches < 5 required"
-      },
-      {
-        "root": "reward",
-        "launches": 3,
-        "deployers": 1,
-        "baseline_share": 0.0037,
-        "multiple": 3.5,
-        "state": "BELOW",
-        "reason": "reward: 3.5x over baseline < 6.0x required"
-      },
-      {
-        "root": "chop",
-        "launches": 3,
-        "deployers": 3,
-        "baseline_share": 0.0041,
-        "multiple": 3.2,
-        "state": "BELOW",
-        "reason": "chop: 3.2x over baseline < 6.0x required"
-      },
-      {
-        "root": "position",
-        "launches": 3,
-        "deployers": 3,
-        "baseline_share": 0.0054,
-        "multiple": 2.4,
-        "state": "BELOW",
-        "reason": "position: 2.4x over baseline < 6.0x required"
+        "reason": "layerbank: 2.3x over baseline < 6.0x required"
       },
       {
         "root": "staked",
+        "launches": 4,
+        "deployers": 4,
+        "baseline_share": 0.0069,
+        "multiple": 1.8,
+        "state": "BELOW",
+        "reason": "staked: 1.8x over baseline < 6.0x required"
+      },
+      {
+        "root": "uni",
+        "launches": 4,
+        "deployers": 4,
+        "baseline_share": 0.0424,
+        "multiple": 0.3,
+        "state": "BELOW",
+        "reason": "uni: 0.3x over baseline < 6.0x required"
+      },
+      {
+        "root": "hast",
+        "launches": 3,
+        "deployers": 2,
+        "baseline_share": 0.0004,
+        "multiple": 22.9,
+        "state": "THIN",
+        "reason": "hast: 3 launches < 5 required"
+      },
+      {
+        "root": "rats",
+        "launches": 3,
+        "deployers": 2,
+        "baseline_share": 0.0004,
+        "multiple": 22.9,
+        "state": "THIN",
+        "reason": "rats: 3 launches < 5 required"
+      },
+      {
+        "root": "wagies",
         "launches": 3,
         "deployers": 3,
-        "baseline_share": 0.0069,
-        "multiple": 1.9,
+        "baseline_share": 0.0004,
+        "multiple": 22.9,
+        "state": "THIN",
+        "reason": "wagies: 3 launches < 5 required"
+      },
+      {
+        "root": "wolf",
+        "launches": 3,
+        "deployers": 3,
+        "baseline_share": 0.0004,
+        "multiple": 22.9,
+        "state": "THIN",
+        "reason": "wolf: 3 launches < 5 required"
+      },
+      {
+        "root": "wolfcoin",
+        "launches": 3,
+        "deployers": 3,
+        "baseline_share": 0.0004,
+        "multiple": 22.9,
+        "state": "THIN",
+        "reason": "wolfcoin: 3 launches < 5 required"
+      },
+      {
+        "root": "exchange",
+        "launches": 3,
+        "deployers": 3,
+        "baseline_share": 0.0005,
+        "multiple": 18.3,
+        "state": "THIN",
+        "reason": "exchange: 3 launches < 5 required"
+      },
+      {
+        "root": "street",
+        "launches": 3,
+        "deployers": 3,
+        "baseline_share": 0.0009,
+        "multiple": 10.2,
+        "state": "THIN",
+        "reason": "street: 3 launches < 5 required"
+      },
+      {
+        "root": "technology",
+        "launches": 3,
+        "deployers": 2,
+        "baseline_share": 0.001,
+        "multiple": 9.2,
+        "state": "THIN",
+        "reason": "technology: 3 launches < 5 required"
+      },
+      {
+        "root": "robin",
+        "launches": 3,
+        "deployers": 3,
+        "baseline_share": 0.0017,
+        "multiple": 5.4,
         "state": "BELOW",
-        "reason": "staked: 1.9x over baseline < 6.0x required"
+        "reason": "robin: 5.4x over baseline < 6.0x required"
+      },
+      {
+        "root": "ramses",
+        "launches": 3,
+        "deployers": 3,
+        "baseline_share": 0.0068,
+        "multiple": 1.3,
+        "state": "BELOW",
+        "reason": "ramses: 1.3x over baseline < 6.0x required"
+      },
+      {
+        "root": "weth",
+        "launches": 3,
+        "deployers": 3,
+        "baseline_share": 0.0073,
+        "multiple": 1.3,
+        "state": "BELOW",
+        "reason": "weth: 1.3x over baseline < 6.0x required"
+      },
+      {
+        "root": "volatile",
+        "launches": 3,
+        "deployers": 2,
+        "baseline_share": 0.0083,
+        "multiple": 1.1,
+        "state": "BELOW",
+        "reason": "volatile: 1.1x over baseline < 6.0x required"
       },
       {
         "root": "aetheryn",
         "launches": 2,
         "deployers": 2,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
         "reason": "aetheryn: 2 launches < 5 required"
       },
       {
-        "root": "fad",
+        "root": "afc",
         "launches": 2,
         "deployers": 1,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
-        "reason": "fad: 2 launches < 5 required"
+        "reason": "afc: 2 launches < 5 required"
       },
       {
-        "root": "fc",
+        "root": "ball",
+        "launches": 2,
+        "deployers": 2,
+        "baseline_share": 0.0004,
+        "multiple": 15.3,
+        "state": "THIN",
+        "reason": "ball: 2 launches < 5 required"
+      },
+      {
+        "root": "claudia",
+        "launches": 2,
+        "deployers": 2,
+        "baseline_share": 0.0004,
+        "multiple": 15.3,
+        "state": "THIN",
+        "reason": "claudia: 2 launches < 5 required"
+      },
+      {
+        "root": "dcty",
+        "launches": 2,
+        "deployers": 2,
+        "baseline_share": 0.0004,
+        "multiple": 15.3,
+        "state": "THIN",
+        "reason": "dcty: 2 launches < 5 required"
+      },
+      {
+        "root": "fcd",
         "launches": 2,
         "deployers": 1,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
-        "reason": "fc: 2 launches < 5 required"
+        "reason": "fcd: 2 launches < 5 required"
       },
       {
-        "root": "fluence",
+        "root": "feed",
         "launches": 2,
         "deployers": 2,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
-        "reason": "fluence: 2 launches < 5 required"
+        "reason": "feed: 2 launches < 5 required"
       },
       {
-        "root": "ghood",
+        "root": "fire",
         "launches": 2,
         "deployers": 2,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
-        "reason": "ghood: 2 launches < 5 required"
+        "reason": "fire: 2 launches < 5 required"
       },
       {
-        "root": "lista",
+        "root": "hooja",
+        "launches": 2,
+        "deployers": 2,
+        "baseline_share": 0.0004,
+        "multiple": 15.3,
+        "state": "THIN",
+        "reason": "hooja: 2 launches < 5 required"
+      },
+      {
+        "root": "lien",
         "launches": 2,
         "deployers": 1,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
-        "reason": "lista: 2 launches < 5 required"
+        "reason": "lien: 2 launches < 5 required"
       },
       {
-        "root": "pumpchan",
+        "root": "mines",
         "launches": 2,
         "deployers": 2,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
-        "reason": "pumpchan: 2 launches < 5 required"
+        "reason": "mines: 2 launches < 5 required"
       },
       {
-        "root": "squirrel",
+        "root": "mongodb",
         "launches": 2,
         "deployers": 2,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
-        "reason": "squirrel: 2 launches < 5 required"
+        "reason": "mongodb: 2 launches < 5 required"
       },
       {
-        "root": "tools",
+        "root": "note",
+        "launches": 2,
+        "deployers": 1,
+        "baseline_share": 0.0004,
+        "multiple": 15.3,
+        "state": "THIN",
+        "reason": "note: 2 launches < 5 required"
+      },
+      {
+        "root": "pf",
         "launches": 2,
         "deployers": 2,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
-        "reason": "tools: 2 launches < 5 required"
+        "reason": "pf: 2 launches < 5 required"
       },
       {
-        "root": "trenchy",
+        "root": "price",
         "launches": 2,
         "deployers": 2,
         "baseline_share": 0.0004,
-        "multiple": 21.8,
+        "multiple": 15.3,
         "state": "THIN",
-        "reason": "trenchy: 2 launches < 5 required"
-      },
-      {
-        "root": "upcember",
-        "launches": 2,
-        "deployers": 2,
-        "baseline_share": 0.0004,
-        "multiple": 21.8,
-        "state": "THIN",
-        "reason": "upcember: 2 launches < 5 required"
-      },
-      {
-        "root": "microsoft",
-        "launches": 2,
-        "deployers": 2,
-        "baseline_share": 0.0005,
-        "multiple": 17.5,
-        "state": "THIN",
-        "reason": "microsoft: 2 launches < 5 required"
-      },
-      {
-        "root": "trench",
-        "launches": 2,
-        "deployers": 2,
-        "baseline_share": 0.0009,
-        "multiple": 9.7,
-        "state": "THIN",
-        "reason": "trench: 2 launches < 5 required"
-      },
-      {
-        "root": "short",
-        "launches": 2,
-        "deployers": 2,
-        "baseline_share": 0.001,
-        "multiple": 8.7,
-        "state": "THIN",
-        "reason": "short: 2 launches < 5 required"
+        "reason": "price: 2 launches < 5 required"
       }
     ],
     "recent": [
       {
-        "address": "0xf8e0ab443098c0738489b5baffbd32a1341f2289",
-        "name": "Borro USDG",
-        "symbol": "bUSDG",
-        "deployer": "0x3a17bfff7c6fb05f8c49d3d7181849e531026896",
-        "block": 127033128,
-        "ts": "2026-12-01T03:20:05.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xda07741dad4b17bfb81a2897b29f4e65b48c0087",
-        "name": "Joe",
-        "symbol": "Joe",
-        "deployer": "0x34800796b9af08ff48370c1023601d0597f3b431",
-        "block": 127032475,
-        "ts": "2026-12-01T03:18:55.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xa3498fac3c5230b4fea1bf15180be8a064367777",
-        "name": "luh twizzy",
-        "symbol": "twizzy",
-        "deployer": "0x526cfb19076d625e51e7d7107db9ba911cc59088",
-        "block": 127032092,
-        "ts": "2026-12-01T03:18:15.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x18a83d2074cfe3dcaa5244072ae03c7f8567226d",
-        "name": "noesis",
-        "symbol": "jack",
-        "deployer": "0x334a34eff1cbfdd0a886a54b369c50e4233ddc1b",
-        "block": 127031998,
-        "ts": "2026-12-01T03:18:06.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x2ac0f457636ce3cf939a19f34713d446e841f0af",
-        "name": "Cuck Capital",
-        "symbol": "CUCK",
-        "deployer": "0xa3af060b6b7140866211c4d7ab608cede8432c70",
-        "block": 127031944,
-        "ts": "2026-12-01T03:18:00.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x88ad8ddf1e3898412146a534538d418c6f8a9062",
-        "name": "STANDARD",
-        "symbol": "STANDARD",
-        "deployer": "0xc873b7321e79597dd75a371cc9de7c55cac128cd",
-        "block": 127031806,
-        "ts": "2026-12-01T03:17:46.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x240e3317d22f1c8c8996ad4c56d8f1eb264f0bd5",
-        "name": "Bones of the Wild",
-        "symbol": "Bones of the Wild",
-        "deployer": "0xc182328a9e6d424d37af44f8043196f8f6877230",
-        "block": 127031646,
-        "ts": "2026-12-01T03:17:30.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x88599809b1b6cee6a879c216eedb7f04e5f379f4",
-        "name": "はむにぎり",
-        "symbol": "Hamunigiri",
-        "deployer": "0x7bfcb69a1f1f366266ebeba44320d4c1cd28869a",
-        "block": 127031336,
-        "ts": "2026-12-01T03:16:57.000Z",
-        "ts_exact": true,
-        "direct": true
-      },
-      {
-        "address": "0xb2babc4731c9bc67c40105ac6dae07757d3f4364",
-        "name": "Uniswap V2",
-        "symbol": "UNI-V2",
-        "deployer": "0x279e7ca0d4078ea32016d9e1d22ffee6cfaa4dd5",
-        "block": 127031274,
-        "ts": "2026-12-01T03:16:51.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xd881830feafb6ffc3a1d5ca26ed73ad02cdb9a42",
-        "name": "Crack",
-        "symbol": "CRACK",
-        "deployer": "0x927b429b8ef1110b7fb3e9842fd135d0f2dc7cc5",
-        "block": 127030744,
-        "ts": "2026-12-01T03:15:57.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xba15ceb4359c7b324f9b4a3c47fd90317777efb4",
-        "name": "MAG-7",
-        "symbol": "MAG7",
-        "deployer": "0xa3af060b6b7140866211c4d7ab608cede8432c70",
-        "block": 127030514,
-        "ts": "2026-12-01T03:15:32.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x1f5c1a978d605830b45e1050173b923332d3cec9",
-        "name": "UNITREE • SSE Stock Token",
-        "symbol": "UNITREE",
-        "deployer": "0xa8fbf0120e1d25dc5b9bca877cd20eac18693341",
-        "block": 127030442,
-        "ts": "2026-12-01T03:15:24.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xbbb6c29bcc3a1028a2b54310df73f4f7a3bcb373",
-        "name": "Anthropic, PBC Class A Common Stock • Robinhood Token",
-        "symbol": "ANT",
-        "deployer": "0x2b94105fff37630f98e1f24811dad588fc5c3a87",
-        "block": 127030262,
-        "ts": "2026-12-01T03:15:05.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xf1de2f92df8233a9b4256c0a8f318b828a7bb204",
-        "name": "Latens",
-        "symbol": "LTNS",
-        "deployer": "0x56ee426b669998497b1ed662d9bd7546d95bffa5",
-        "block": 127029553,
-        "ts": "2026-12-01T03:13:50.000Z",
-        "ts_exact": true,
-        "direct": true
-      },
-      {
-        "address": "0x1e1947fc8abac8fe43b22fa2f7d5c5744ee6683b",
-        "name": "Giga Volatile AMM - WETH/WSM",
-        "symbol": "GIGA-vAMM-WETH/WSM",
-        "deployer": "0x6866a6a28129839f67da069ceb68ad258830363e",
-        "block": 127028058,
-        "ts": "2026-12-01T03:11:12.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x47acd463e711ad1ba3f5cf8240f91cc5f4c5a376",
-        "name": "newoathvane",
-        "symbol": "VANE",
-        "deployer": "0x5df9489a8ad21beee7e9e6be9d43bd10c292a469",
-        "block": 127027889,
-        "ts": "2026-12-01T03:10:55.000Z",
-        "ts_exact": true,
-        "direct": true
-      },
-      {
-        "address": "0x5032fea6fecc6366929fcbd552d0be8a4f947777",
-        "name": "Whel",
-        "symbol": "WHEL",
-        "deployer": "0xa7ba884561771e707f7f29bd5388b77f1e470daf",
-        "block": 127027825,
-        "ts": "2026-12-01T03:10:48.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x41738f0e1e1a127d8e1e37c12309df142dad0087",
-        "name": "Snibbu",
-        "symbol": "SNIBBU",
-        "deployer": "0x000ece0e598f89c0c567f652e2ab48d6edac7bf6",
-        "block": 127027624,
-        "ts": "2026-12-01T03:10:28.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xd769a12e0e39c6ff357e205865e244cb6a1f40f0",
-        "name": "GoldBerg",
-        "symbol": "GLDBRG",
-        "deployer": "0xfa322cfea4ede2a06e527f54f8273d36831a40de",
-        "block": 127027209,
-        "ts": "2026-12-01T03:09:46.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x14a6bd207764b466be174d885ad38ddeb7f7479d",
-        "name": "FORTNITE INFINITE",
-        "symbol": "INFINITE",
-        "deployer": "0x8227682a9bb75077c48be5cfc7912290c78f3658",
-        "block": 127027182,
-        "ts": "2026-12-01T03:09:43.000Z",
-        "ts_exact": true,
-        "direct": true
-      },
-      {
-        "address": "0xe835a81fbf1ec0ea4c495dd905c6577aafcadcd9",
-        "name": "Wry",
-        "symbol": "WRY",
-        "deployer": "0x96111cc4867c5e1c22da4b79bb8852b9e2a07eb1",
-        "block": 127027049,
-        "ts": "2026-12-01T03:09:30.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xb1d3d51cb75de34dd6b1035eda54bfae832695b9",
-        "name": "Latens",
-        "symbol": "LTNS",
-        "deployer": "0x56ee426b669998497b1ed662d9bd7546d95bffa5",
-        "block": 127026662,
-        "ts": "2026-12-01T03:08:50.000Z",
-        "ts_exact": true,
-        "direct": true
-      },
-      {
-        "address": "0xe39df96c19108ef19886e3312fad309fb3768d7e",
-        "name": "gHOOD Short Engine",
-        "symbol": "gsHOOD-E",
-        "deployer": "0x8f48fff41a76c02210e3a695d31f2b1a9b8139a4",
-        "block": 127026588,
-        "ts": "2026-12-01T03:08:42.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x6097c97446606f4d916286f73d381d032cde7757",
-        "name": "gHOOD Short",
-        "symbol": "gsHOOD",
-        "deployer": "0x4f5afc62098c36e6d8d018f26f8f6785bba4dbd3",
-        "block": 127026341,
-        "ts": "2026-12-01T03:08:17.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xa13263cd2b96bbcca8b07114d30a2bd9d73b7777",
-        "name": "Jupiter 2011 incident",
-        "symbol": "2011",
-        "deployer": "0xcac862a1993dea9580a96535e3f48d99b0189b10",
-        "block": 127026303,
-        "ts": "2026-12-01T03:08:13.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x407ae6a3ec402ea6301c035d255654a7790e4e7f",
-        "name": "noesis",
-        "symbol": "jack",
-        "deployer": "0x6f26462fed87f421bf4a84606ce03d2842d8d16e",
-        "block": 127026248,
-        "ts": "2026-12-01T03:08:07.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0xc29561bdf252efd6bc5dd4c7d3e1429c9e0490b2",
-        "name": "Uniswap V2",
-        "symbol": "UNI-V2",
-        "deployer": "0x8b6185efffaac1aa48d25c380bfcfcb245db63e8",
-        "block": 127026233,
-        "ts": "2026-12-01T03:08:06.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x16eb5e1be53a617abd24c4beec07dd5a80b41248",
-        "name": "Predictor-b5092d32",
-        "symbol": "PRD-b5092d32",
-        "deployer": "0xc2b5a393d40a43b727664dfb7cbd5cdc8ed58c48",
-        "block": 127024999,
-        "ts": "2026-12-01T03:06:00.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x350344f61cff7ba0966de852e935886cc746d70c",
-        "name": "Counterparty-b5092d32",
-        "symbol": "CTR-b5092d32",
-        "deployer": "0xc2b5a393d40a43b727664dfb7cbd5cdc8ed58c48",
-        "block": 127024999,
-        "ts": "2026-12-01T03:06:00.000Z",
-        "ts_exact": true,
-        "direct": false
-      },
-      {
-        "address": "0x2af83b7bedc2096a12eafab5b729d7ee03841e18",
-        "name": "dolly",
-        "symbol": "DOLLY",
+        "address": "0xb532f26b9ddac0c3593b452682a68753fbf71e18",
+        "name": "NVDA Doge",
+        "symbol": "NVDGE",
         "deployer": "0x387ae0b63dcd92f0220149d31958c72c270993fc",
-        "block": 127024856,
-        "ts": "2026-12-01T03:05:45.000Z",
+        "block": 127658868,
+        "ts": "2026-12-01T21:39:26.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0xe7d7f19c6f155a81a05a14f4e7344671b7fd105a",
+        "address": "0xe56f8fb67ea18f0ec2e3555b2694d70b40ab7777",
+        "name": "Cleudia",
+        "symbol": "CLEUDIA",
+        "deployer": "0xe26a8a93a803f6dcc9355da3beac69d733ddfd5d",
+        "block": 127658707,
+        "ts": "2026-12-01T21:39:08.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x696bd01fcaa8cc8ea747b76cb409c9f809077777",
+        "name": "Claudia",
+        "symbol": "CLAUDIA",
+        "deployer": "0xd268015207f2c8c1aa688d7458b03cbda5237c61",
+        "block": 127658192,
+        "ts": "2026-12-01T21:38:12.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0xd77d01e06256c67179932b8be7104904afc24e01",
+        "name": "Sheepcoin",
+        "symbol": "SHEEP",
+        "deployer": "0x882dfbd61b8ace34c5fe887687448d7779c0d781",
+        "block": 127658151,
+        "ts": "2026-12-01T21:38:07.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x19993b3cf15c1055063468eb932f5e335a7526ea",
+        "name": "memecoin",
+        "symbol": "MEME",
+        "deployer": "0x4e2bd87ec828601cedaee948d61f64c0a2673b84",
+        "block": 127658080,
+        "ts": "2026-12-01T21:38:00.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x29d51b9b86e7f872e69e94df980d964f4a27cd84",
+        "name": "Attesta",
+        "symbol": "ATTESTA",
+        "deployer": "0x908e669dc6c838c11e469704b5997323dc0c8788",
+        "block": 127657876,
+        "ts": "2026-12-01T21:37:39.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x4a35a5ec2a50a4d2957b2f2366e017f526cab318",
+        "name": "Foundry Compute Dollar",
+        "symbol": "USDF",
+        "deployer": "0xc1f3547241fe1bc7cb4fb943c67ef5d0263da352",
+        "block": 127657763,
+        "ts": "2026-12-01T21:37:27.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x89deccf64e2fbba7ae6ce54c8a5161bfcb055164",
+        "name": "The Black Bull 1x Long",
+        "symbol": "ANSEM",
+        "deployer": "0x7c4f9dfb2920aa66de38eee57b9fc5a949d787aa",
+        "block": 127657545,
+        "ts": "2026-12-01T21:37:04.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0xed333c3c8f342eba5f2ff73a6d8938a0ed870087",
+        "name": "PF Changs",
+        "symbol": "PF",
+        "deployer": "0x000ece0e598f89c0c567f652e2ab48d6edac7bf6",
+        "block": 127657536,
+        "ts": "2026-12-01T21:37:03.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x0717c58dc5929bb6d704d68d3339e91d36e7d879",
+        "name": "FullRange-TTWO-DCTY-10000-0",
+        "symbol": "FullRange-TTWO-DCTY-10000-0",
+        "deployer": "0xfbce537fa9841034ad1fd5708a4c8b7fe1436b60",
+        "block": 127657377,
+        "ts": "2026-12-01T21:36:47.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x87086329b677c94df4da5dfe9a8da90c73c535bf",
+        "name": "Volatile AMM - UP/USDG",
+        "symbol": "vAMM-UP/USDG",
+        "deployer": "0x4da6fa436965c02fd72088e95eb84038ebc299aa",
+        "block": 127656453,
+        "ts": "2026-12-01T21:35:11.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x1edf4648106c5c376266fca47e87a0053e49bb20",
+        "name": "PonsID",
+        "symbol": "PID",
+        "deployer": "0x73ec8f27d8d08f7b223612449ba53b0c081b06f0",
+        "block": 127655928,
+        "ts": "2026-12-01T21:34:15.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0xa10c3308aaf77c74b610535e247e04a6fd1a7777",
+        "name": "Super Thick Oversized Natural Knockers",
+        "symbol": "STONK",
+        "deployer": "0x21853863aeec000ebfa52e46b366fdf2ac02ca6b",
+        "block": 127655034,
+        "ts": "2026-12-01T21:32:43.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x55f2a9d3dee704cd51bbc20c7a45db8fe7723813",
         "name": "Uniswap V2",
         "symbol": "UNI-V2",
-        "deployer": "0x279e7ca0d4078ea32016d9e1d22ffee6cfaa4dd5",
-        "block": 127024384,
-        "ts": "2026-12-01T03:04:55.000Z",
+        "deployer": "0x1db9c4b0fe53407ab261f67ce1fb53b9b92d0958",
+        "block": 127654980,
+        "ts": "2026-12-01T21:32:38.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0xf37c0c5996503fdd2b5ccce36e659cd30393ae59",
-        "name": "ArcadiaV2 Global Dollar Debt",
-        "symbol": "darcV2USDG",
-        "deployer": "0x9e1ab503924edb64bec28c81bf1497d7f8f55735",
-        "block": 127024193,
-        "ts": "2026-12-01T03:04:35.000Z",
+        "address": "0x12e53e58d25ae623d6bf730c759613c73e656968",
+        "name": "Rat Wardens",
+        "symbol": "RATWA",
+        "deployer": "0x39b725a5e58b62e66f3a5473e50fc091a2323c55",
+        "block": 127654958,
+        "ts": "2026-12-01T21:32:35.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0xea96888731e987d230817cdb8dda8c379a1fb724",
-        "name": "RHT2",
-        "symbol": "RHT2",
-        "deployer": "0x107b73b007c26173492ffd3780420438b46db52f",
-        "block": 127024042,
-        "ts": "2026-12-01T03:04:20.000Z",
+        "address": "0xc21df1bb620ebe7f5ae0144df50de28ce0d47ae7",
+        "name": "GMCards",
+        "symbol": "GM",
+        "deployer": "0xd465496741c1f799e202acc0a6f8f01794a6e14a",
+        "block": 127654932,
+        "ts": "2026-12-01T21:32:33.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0x374f9c18658b708a037513f7339d3248372cc948",
-        "name": "Predictor-210c175e",
-        "symbol": "PRD-210c175e",
-        "deployer": "0xc2b5a393d40a43b727664dfb7cbd5cdc8ed58c48",
-        "block": 127024031,
-        "ts": "2026-12-01T03:04:18.000Z",
+        "address": "0xe4f6a7b4147675e9c041179b8ddfd6fe9abb2029",
+        "name": "Sakura Inu",
+        "symbol": "SI",
+        "deployer": "0x1db9c4b0fe53407ab261f67ce1fb53b9b92d0958",
+        "block": 127654833,
+        "ts": "2026-12-01T21:32:22.000Z",
+        "ts_exact": true,
+        "direct": true
+      },
+      {
+        "address": "0x0a126eea3c111ae5fa56637579f9cf4fcf4e8631",
+        "name": "Runcheck Prisma",
+        "symbol": "RCPR",
+        "deployer": "0x67c588abf725fb246e347fe07cb77f32dfdc09c2",
+        "block": 127654797,
+        "ts": "2026-12-01T21:32:19.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0xcd56c66e37a6b3318f070c5b85058f373ec23b09",
-        "name": "Counterparty-210c175e",
-        "symbol": "CTR-210c175e",
-        "deployer": "0xc2b5a393d40a43b727664dfb7cbd5cdc8ed58c48",
-        "block": 127024031,
-        "ts": "2026-12-01T03:04:18.000Z",
+        "address": "0xc41b0b189eef09536a3cbafcc58c1e9f20b6904a",
+        "name": "Reside copy 11",
+        "symbol": "RESIDE",
+        "deployer": "0x1d3935978646726443cbb85bc4be6a2e8d11733b",
+        "block": 127654759,
+        "ts": "2026-12-01T21:32:15.000Z",
+        "ts_exact": true,
+        "direct": true
+      },
+      {
+        "address": "0x761166e11ec050f42f1d40ce8e7c3b5b90749e48",
+        "name": "SHIESTY Ghosts",
+        "symbol": "GHOST",
+        "deployer": "0x123901a6e8119670c66014ff85e8eb1dca7a083b",
+        "block": 127654501,
+        "ts": "2026-12-01T21:31:48.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0x7f880d69b0f790cd5621f1b4fe233a1723987777",
-        "name": "Noesis",
-        "symbol": "JACK",
-        "deployer": "0x1b4ebe73585b94578dc055c6ac7e89333fdadcf7",
-        "block": 127023997,
-        "ts": "2026-12-01T03:04:15.000Z",
+        "address": "0xa5b52bbd467d86a02bfa083a7545408b0b808591",
+        "name": "Sheepcoin",
+        "symbol": "SHEEP",
+        "deployer": "0x3c23b07faba2c01de07e44fa265a0e83b0b72e87",
+        "block": 127654458,
+        "ts": "2026-12-01T21:31:44.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0x62496467697419017958900bb77b314f32660bdd",
-        "name": "Bad Panther Club",
-        "symbol": "BPC",
-        "deployer": "0xe8f60ee92ec3f5b426c7eb6e1b1c2c6b21571d7f",
-        "block": 127023857,
-        "ts": "2026-12-01T03:04:01.000Z",
+        "address": "0xb5bf3d2e181b95a0b4ba1cca7ba9b4ae5abf3e2e",
+        "name": "Wolfcoin",
+        "symbol": "WOLF",
+        "deployer": "0xefc637680a35327439379bb6c2b80033f5bee870",
+        "block": 127654217,
+        "ts": "2026-12-01T21:31:18.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0x4ec8dac65b6a60fb904f3d900c39ce0343242663",
-        "name": "Uniswap V2",
-        "symbol": "UNI-V2",
-        "deployer": "0x279e7ca0d4078ea32016d9e1d22ffee6cfaa4dd5",
-        "block": 127023389,
-        "ts": "2026-12-01T03:03:12.000Z",
+        "address": "0x565d24485e24219be36f7d8c67aae4aaf1081524",
+        "name": "ROPECUTTER",
+        "symbol": "ROPEC",
+        "deployer": "0x39b725a5e58b62e66f3a5473e50fc091a2323c55",
+        "block": 127653590,
+        "ts": "2026-12-01T21:30:14.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0xa6d57c0e7212c6b8e34241e2141ec315010e3105",
-        "name": "SPIKE",
-        "symbol": "SPIKE",
-        "deployer": "0x3e3546fb05bdf6c1926291411208a2e548b2735c",
-        "block": 127023381,
-        "ts": "2026-12-01T03:03:11.000Z",
+        "address": "0x03dfbbe0ac4e7bcdafd08ed41a400326b77d8c80",
+        "name": "Johnson & Johnson • Robinhood Token",
+        "symbol": "JNJ",
+        "deployer": "0x2b94105fff37630f98e1f24811dad588fc5c3a87",
+        "block": 127653550,
+        "ts": "2026-12-01T21:30:10.000Z",
         "ts_exact": true,
         "direct": false
       },
       {
-        "address": "0x61bd43c1bda81573e3bcbada96aaa81690000a50",
-        "name": "Edge Fund",
-        "symbol": "EDGE",
-        "deployer": "0xa3af060b6b7140866211c4d7ab608cede8432c70",
-        "block": 127023105,
-        "ts": "2026-12-01T03:02:44.000Z",
+        "address": "0x40858070814a57fdf33a613ae84fe0a8b4a874f7",
+        "name": "syrupUSDG",
+        "symbol": "syrupUSDG",
+        "deployer": "0x23a1ac7c9233abdacb475f1a7f6c5c7d0405125b",
+        "block": 127653488,
+        "ts": "2026-12-01T21:30:04.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x12d2941d4639f9d032fef0e899cb086a7551a1ea",
+        "name": "OUTLAWSx",
+        "symbol": "Robinhood chain",
+        "deployer": "0x2855008c7764fb35fc73407e2091f5de2c577ecf",
+        "block": 127653368,
+        "ts": "2026-12-01T21:29:51.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x2440a487d69617f167fda54542d35ea7873a1225",
+        "name": "Assetha Origins",
+        "symbol": "AOS",
+        "deployer": "0xc33672a4d3a39a430b25df90d90d95e020c68b14",
+        "block": 127653367,
+        "ts": "2026-12-01T21:29:51.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0xd460ca834be01de27e9606ce9f008d6dec9dad1c",
+        "name": "Ribbit",
+        "symbol": "RIBBI",
+        "deployer": "0x39b725a5e58b62e66f3a5473e50fc091a2323c55",
+        "block": 127653336,
+        "ts": "2026-12-01T21:29:47.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0xd8b33a80a2e2b6889add7d6ea2f77a854e806bdd",
+        "name": "Robin Thief",
+        "symbol": "Robin Thief",
+        "deployer": "0xc33672a4d3a39a430b25df90d90d95e020c68b14",
+        "block": 127653106,
+        "ts": "2026-12-01T21:29:23.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x14d24a643bd3aad408a1d007cb13dd3c5c7e6a74",
+        "name": "Street Art",
+        "symbol": "SET",
+        "deployer": "0x39b725a5e58b62e66f3a5473e50fc091a2323c55",
+        "block": 127652986,
+        "ts": "2026-12-01T21:29:10.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x539d365b0cef045ae8de38bbe9d5c0e8c93c5801",
+        "name": "elysns",
+        "symbol": "sdds",
+        "deployer": "0x61e433e1986cb1c65e7de8fa04fe9c4917d50536",
+        "block": 127652985,
+        "ts": "2026-12-01T21:29:10.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0xa71015247b8f41eb537cf4510a564023c904b4fe",
+        "name": "Claudia",
+        "symbol": "CLAUDIA",
+        "deployer": "0xa44f62458830f9fccf4e717abd64f540c0164e66",
+        "block": 127652714,
+        "ts": "2026-12-01T21:28:41.000Z",
+        "ts_exact": true,
+        "direct": true
+      },
+      {
+        "address": "0x80ae680481624c2e4f03c8b8a087141911f26332",
+        "name": "Granary Test Index",
+        "symbol": "GTIDX",
+        "deployer": "0x414657f6828718fd70cffcf2ec9c667a28627f98",
+        "block": 127652575,
+        "ts": "2026-12-01T21:28:27.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x903c50abb52da9337f8b4be26d4a5b667b390087",
+        "name": "Googoogaga",
+        "symbol": "Googoogaga",
+        "deployer": "0xd4875af0ae4491868c1ad20c752232a6b54a3568",
+        "block": 127652526,
+        "ts": "2026-12-01T21:28:22.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x79cb7f1ea25a68097e6e8ce70e4232a6dd407777",
+        "name": "trencher",
+        "symbol": "TRENCHER",
+        "deployer": "0x09f8b989e9e3bd7dad3eda22645c87cb0b5580ad",
+        "block": 127652444,
+        "ts": "2026-12-01T21:28:13.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0xc3dad2ec9e1f6cdd8c8323991d4380a069180595",
+        "name": "stonker",
+        "symbol": "stonker",
+        "deployer": "0x3a20068089d5481d5a28fdad4c1c54ace3b5a4f6",
+        "block": 127652406,
+        "ts": "2026-12-01T21:28:09.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x080268f87555bb60db95622a862f762a9e489a7a",
+        "name": "Ghosties RH",
+        "symbol": "GR",
+        "deployer": "0x39b725a5e58b62e66f3a5473e50fc091a2323c55",
+        "block": 127652220,
+        "ts": "2026-12-01T21:27:50.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0x3d5ca5d4fb8ba7f5e704029953a513705e8b3eff",
+        "name": "هذه سارق بن قحـ٪ـبة",
+        "symbol": "ETH",
+        "deployer": "0x39b725a5e58b62e66f3a5473e50fc091a2323c55",
+        "block": 127652195,
+        "ts": "2026-12-01T21:27:47.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0xd7babdd4276906cd92f248eb1f7aa7f970936919",
+        "name": "Aether",
+        "symbol": "AETHERCOR",
+        "deployer": "0x61be71b9f1170235e8e0fdd6a62787a7d471c1ff",
+        "block": 127652161,
+        "ts": "2026-12-01T21:27:44.000Z",
+        "ts_exact": true,
+        "direct": false
+      },
+      {
+        "address": "0xa4b3ec499fb48eafb97161bd28df98dd898792ac",
+        "name": "Luna Rekt",
+        "symbol": "LUNAR",
+        "deployer": "0x39b725a5e58b62e66f3a5473e50fc091a2323c55",
+        "block": 127651964,
+        "ts": "2026-12-01T21:27:23.000Z",
         "ts_exact": true,
         "direct": false
       }
