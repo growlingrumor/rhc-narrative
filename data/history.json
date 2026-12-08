@@ -1,18 +1,5 @@
 [
   {
-    "closed_at": "2026-11-28T18:35:56.000Z",
-    "window_hours": 1,
-    "launches": 258,
-    "deployers": 190,
-    "roots": 363,
-    "narratives": 1,
-    "top": "artcoin",
-    "top_launches": 12,
-    "top_wallets": 12,
-    "multiple": 116.3,
-    "baseline_ready": true
-  },
-  {
     "closed_at": "2026-11-28T23:57:22.000Z",
     "window_hours": 1,
     "launches": 187,
@@ -309,6 +296,19 @@
     "top_launches": null,
     "top_wallets": null,
     "multiple": null,
+    "baseline_ready": true
+  },
+  {
+    "closed_at": "2026-12-08T23:44:43.000Z",
+    "window_hours": 1,
+    "launches": 286,
+    "deployers": 173,
+    "roots": 377,
+    "narratives": 3,
+    "top": "american",
+    "top_launches": 6,
+    "top_wallets": 6,
+    "multiple": 16.1,
     "baseline_ready": true
   }
 ]
