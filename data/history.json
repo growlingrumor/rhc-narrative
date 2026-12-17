@@ -1,18 +1,5 @@
 [
   {
-    "closed_at": "2026-12-06T13:20:24.000Z",
-    "window_hours": 1,
-    "launches": 229,
-    "deployers": 165,
-    "roots": 309,
-    "narratives": 2,
-    "top": "blip",
-    "top_launches": 10,
-    "top_wallets": 10,
-    "multiple": 109.2,
-    "baseline_ready": true
-  },
-  {
     "closed_at": "2026-12-06T21:23:50.000Z",
     "window_hours": 1,
     "launches": 222,
@@ -309,6 +296,19 @@
     "top_launches": 6,
     "top_wallets": 6,
     "multiple": 33.6,
+    "baseline_ready": true
+  },
+  {
+    "closed_at": "2026-12-17T22:44:07.000Z",
+    "window_hours": 1,
+    "launches": 289,
+    "deployers": 192,
+    "roots": 364,
+    "narratives": 2,
+    "top": null,
+    "top_launches": null,
+    "top_wallets": null,
+    "multiple": null,
     "baseline_ready": true
   }
 ]
