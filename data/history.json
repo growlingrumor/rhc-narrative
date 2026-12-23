@@ -1,18 +1,5 @@
 [
   {
-    "closed_at": "2026-12-18T13:57:39.000Z",
-    "window_hours": 1,
-    "launches": 288,
-    "deployers": 193,
-    "roots": 431,
-    "narratives": 2,
-    "top": "asscoin",
-    "top_launches": 6,
-    "top_wallets": 6,
-    "multiple": 52.1,
-    "baseline_ready": true
-  },
-  {
     "closed_at": "2026-12-18T18:35:22.000Z",
     "window_hours": 1,
     "launches": 355,
@@ -309,6 +296,19 @@
     "top_launches": 6,
     "top_wallets": 6,
     "multiple": 68.8,
+    "baseline_ready": true
+  },
+  {
+    "closed_at": "2026-12-23T15:30:36.000Z",
+    "window_hours": 1,
+    "launches": 382,
+    "deployers": 252,
+    "roots": 567,
+    "narratives": 1,
+    "top": "ponte",
+    "top_launches": 11,
+    "top_wallets": 10,
+    "multiple": 72,
     "baseline_ready": true
   }
 ]
