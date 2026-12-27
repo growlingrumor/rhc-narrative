@@ -1,18 +1,5 @@
 [
   {
-    "closed_at": "2026-12-22T09:28:43.000Z",
-    "window_hours": 1,
-    "launches": 211,
-    "deployers": 158,
-    "roots": 294,
-    "narratives": 1,
-    "top": "ryoshi",
-    "top_launches": 6,
-    "top_wallets": 6,
-    "multiple": 71.1,
-    "baseline_ready": true
-  },
-  {
     "closed_at": "2026-12-22T17:03:59.000Z",
     "window_hours": 1,
     "launches": 437,
@@ -309,6 +296,19 @@
     "top_launches": 14,
     "top_wallets": 13,
     "multiple": 128.7,
+    "baseline_ready": true
+  },
+  {
+    "closed_at": "2026-12-27T20:57:15.000Z",
+    "window_hours": 1,
+    "launches": 231,
+    "deployers": 134,
+    "roots": 362,
+    "narratives": 0,
+    "top": null,
+    "top_launches": null,
+    "top_wallets": null,
+    "multiple": null,
     "baseline_ready": true
   }
 ]
